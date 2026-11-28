@@ -110,15 +110,15 @@ body{background:#080a08}
 #top .cell-proof-banner{width:auto;max-width:none;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);padding:8px;gap:8px;border-radius:7px}
 #top .cell-proof-banner::before,#top .cell-proof-banner::after,#top .proof-gate,#top .proof-output{display:none}
 #top .proof-code,#top .proof-statement{min-width:0}
-#top .project-socials{margin:auto 0 0;padding:4px clamp(20px,3vw,44px) 20px}
+#top .project-socials{margin:0;padding:4px clamp(20px,3vw,44px) 20px}
 #top .project-socials a,#top .project-socials button{min-height:30px;border-radius:5px;padding:6px 9px;font-size:10px}
 #top .project-socials button b{margin-left:5px}
 
 #top .cell-screen{height:auto!important;min-height:0!important;display:flex;flex-direction:column}
 #top .cell-screen>header{background:#121711;min-height:44px;height:auto;padding:0 15px;font-size:11px}
 #top .cell-screen>header em{font-size:9px;letter-spacing:.08em}
-#top .video-panel-stage{flex:1;height:auto;min-height:555px}
-#top .video-panel-viewport{padding:0;scrollbar-gutter:stable;overscroll-behavior:contain}
+#top .video-panel-stage{position:relative;flex:1;height:auto;min-height:555px}
+#top .video-panel-viewport{position:absolute;inset:0;padding:0;scrollbar-gutter:stable;overscroll-behavior:contain}
 #top .cell-process,#top .cell-feed{height:auto;min-height:270px}
 #top .process-meta{padding:18px;gap:12px}
 #top .process-meta pre,#top .process-meta p{font-size:10px;line-height:1.55}
@@ -152,4 +152,15 @@ body{background:#080a08}
   #top .cell-proof-banner{grid-template-columns:1fr}
   #top .video-panel-stage{height:570px}
   #top .feed-line em{margin-left:0}
+}
+
+.cell-quickstart{margin-top:20px;padding-top:15px;border-top:1px solid #282e25}
+.cell-quickstart h3{margin:0 0 12px;color:#f7f6f2;font:600 15px/1.2 var(--sans)}
+.cell-quickstart ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.cell-quickstart li{min-width:0;padding:10px;border:1px solid #282e25;border-radius:7px;background:#10150f}
+.cell-quickstart strong,.cell-quickstart span{display:block}
+.cell-quickstart strong{color:#a6ff96;font:600 12px/1.35 var(--sans)}
+.cell-quickstart span{margin-top:5px;color:#bbc1b8;font:12px/1.4 var(--sans)}
+@media(max-width:520px){
+  .cell-quickstart ol{grid-template-columns:minmax(0,1fr);gap:6px}
 }
