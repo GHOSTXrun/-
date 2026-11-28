@@ -41,6 +41,7 @@ const nativeBuilder=[join(root,'native/build.mjs'),join(root,'../独立终端/bu
 if(!nativeBuilder)throw Error('Native terminal source is required for the default homepage');
 const native=await import(pathToFileURL(nativeBuilder).href);const result=native.build();
 mkdirSync(join(root,'dist/legacy'),{recursive:true});writeFileSync(join(root,'dist/legacy/index.html'),html);
+mkdirSync(join(root,'dist/legacy/assets'),{recursive:true});copyFileSync(join(root,'assets/noxvil-logo.png'),join(root,'dist/legacy/assets/noxvil-logo.png'));
 for(const file of ['whitepaper.html','WHITEPAPER.md','WHITEPAPER.pdf']){if(!existsSync(join(root,file)))throw Error('Whitepaper artifact missing: '+file);copyFileSync(join(root,file),join(root,'dist',file));copyFileSync(join(root,file),join(root,'dist/legacy',file));}
 mkdirSync(join(root,'dist/native'),{recursive:true});writeFileSync(join(root,'dist/native/index.html'),result.html);
 mkdirSync(join(root,'dist/native/assets'),{recursive:true});copyFileSync(join(root,'assets/noxvil-logo.png'),join(root,'dist/native/assets/noxvil-logo.png'));

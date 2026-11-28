@@ -1,4 +1,4 @@
-# NOXVIL Whitepaper
+# OWLSEQ Whitepaper
 
 Product and Technical Design / Version 0.1 / October 29, 2026
 
@@ -6,13 +6,13 @@ Product and Technical Design / Version 0.1 / October 29, 2026
 
 ## 01 / Executive Summary
 
-NOXVIL is a collaborative terminal for trading research and strategy operations. It connects discovery, safety checks, position sizing, execution records, explanations and accounting in one inspectable workflow.
+OWLSEQ is a collaborative terminal for trading research and strategy operations. It connects discovery, safety checks, position sizing, execution records, explanations and accounting in one inspectable workflow.
 
 The current release is browser-based research software. The primary workspace uses deterministic synthetic quotes and a local ledger. A separate native workspace includes a read-only market adapter and research position tracking. Neither workspace signs transactions, connects a funded wallet or submits exchange orders. The named agents are rule-based software roles, with no LLM integration.
 
 ## 02 / Problem and Product Thesis
 
-A recommendation alone does not explain how a decision became an action. NOXVIL retains the candidate, checks, parameters, action and accounting result together. Rejections are recorded with reasons.
+A recommendation alone does not explain how a decision became an action. OWLSEQ retains the candidate, checks, parameters, action and accounting result together. Rejections are recorded with reasons.
 
 The original overnight story of $33.40 growing to $13,456.22, 71 trades, 47 wins, 24 losses and 23 filtered tokens is an unverified concept scenario. It is not product performance, a backtest or an input to the current ledger. No return is promised.
 
@@ -161,7 +161,7 @@ Passing software checks does not establish profitability, token safety or produc
 - Modeled fees do not include every real-world cost, network fee or execution effect.
 - Research results are not offers, guarantees or forecasts.
 
-NOXVIL makes the decision chain inspectable. It does not eliminate market risk or replace a tested production trading system.
+OWLSEQ makes the decision chain inspectable. It does not eliminate market risk or replace a tested production trading system.
 
 ## 16 / Sources and Version History
 

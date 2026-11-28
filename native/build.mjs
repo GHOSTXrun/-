@@ -17,7 +17,7 @@ export function build(){
  const offlineHtml=html.replaceAll('./assets/noxvil-logo.png',logoData);
  writeFileSync(join(root,'打开独立终端.html'),offlineHtml);mkdirSync(join(root,'dist'),{recursive:true});writeFileSync(join(root,'dist/index.html'),html);
  mkdirSync(join(root,'dist/assets'),{recursive:true});copyFileSync(join(root,'assets/noxvil-logo.png'),join(root,'dist/assets/noxvil-logo.png'));
- console.log('Built independent NOXVIL native terminal (no iframe).');return {html,root};
+ console.log('Built independent OWLSEQ native terminal (no iframe).');return {html,root};
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))build();
 

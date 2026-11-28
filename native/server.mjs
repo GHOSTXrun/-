@@ -20,5 +20,5 @@ createServer(async(req,res)=>{
   const file=path==='/'?'index.html':path.slice(1);if(!publicFiles.has(file)){reply(404,JSON.stringify({error:'Not found'}));return;}
   reply(200,await readFile(join(root,file)),types[file.split('.').at(-1)]||'application/octet-stream');
  }catch(error){reply(502,JSON.stringify({error:'Market connection unavailable',detail:error.message}));}
-}).listen(port,'127.0.0.1',()=>console.log('NOXVIL native terminal: http://127.0.0.1:'+port));
+}).listen(port,'127.0.0.1',()=>console.log('OWLSEQ native terminal: http://127.0.0.1:'+port));
 
