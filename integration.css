@@ -170,3 +170,7 @@ body>.project-socials a:hover{background:var(--acid);color:#080a08}
   body>.project-socials{gap:5px;padding-inline:8px}
   body>.project-socials a,body>.project-socials button{padding-inline:7px;font-size:10px}
 }
+
+body>.project-socials .ca-copy{min-width:0;max-width:100%;text-align:left;user-select:text;cursor:pointer}
+body>.project-socials .ca-copy b{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){body>.project-socials .ca-copy{flex-basis:100%}}
