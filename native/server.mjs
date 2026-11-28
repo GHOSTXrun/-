@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=dirname(fileURLToPath(import.meta.url)),port=Number(process.env.PORT||4310),cache=new Map();
-const publicFiles=new Set(['index.html','styles.css','native.css','app.mjs','view.mjs','market.mjs','model.mjs','打开独立终端.html','assets/noxvil-logo.png']);
+const publicFiles=new Set(['index.html','styles.css','native.css','app.mjs','view.mjs','market.mjs','model.mjs','打开独立终端.html','assets/owlseq-logo.png']);
 const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',mjs:'text/javascript; charset=utf-8',png:'image/png'};
 createServer(async(req,res)=>{
  const reply=(status,body,type='application/json; charset=utf-8')=>{res.writeHead(status,{'content-type':type,'cache-control':'no-store','x-content-type-options':'nosniff'});res.end(body);};

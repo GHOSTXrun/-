@@ -12,7 +12,7 @@ const icon=n=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[n]+'</svg>';
 const esc=s=>String(s??'').replace(/sell simulation failed/gi,'Sell check failed').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
 const when=s=>new Date(s).toLocaleTimeString('en-GB',{hour12:false});
-const owl="<img src=\"./assets/noxvil-logo.png\" alt=\"OWLSEQ\" draggable=\"false\">";
+const owl="<img src=\"./assets/owlseq-logo.png\" alt=\"OWLSEQ\" draggable=\"false\">";
 const label=(a,b)=>'<div class="nd-label"><span>'+a+'</span><span>'+b+'</span></div>';
 let shadow,handlers={};
 export function connectVideoPanel(callbacks){
